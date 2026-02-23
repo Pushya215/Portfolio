@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top left, #0f172a, #020617);
+  color: #e2e8f0;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: rgba(2,6,23,0.8);
+}
+
+.logo {
+  color: #22d3ee;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #22d3ee;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.intro {
+  color: #22d3ee;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: 70px;
+  margin: 20px 0;
+}
+
+.highlight {
+  color: #22d3ee;
+}
+
+.subtitle {
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.primary {
+  background: #22d3ee;
+  color: #020617;
+}
+
+.outline {
+  border: 1px solid #22d3ee;
+  color: #22d3ee;
+}
+
+.section {
+  padding: 120px 10%;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #94a3b8;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: rgba(15,23,42,0.7);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid #1e293b;
+  transition: 0.4s;
+}
+
+.hover-glow:hover {
+  border-color: #22d3ee;
+  box-shadow: 0 0 25px #22d3ee66;
+  transform: translateY(-5px);
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill {
+  padding: 10px 20px;
+  background: #1e293b;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: #22d3ee;
+  color: #020617;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.tags span {
+  display: inline-block;
+  background: #1e293b;
+  padding: 6px 14px;
+  margin-right: 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-title i {
+  color: #22d3ee;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+}
